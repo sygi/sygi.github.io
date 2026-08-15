@@ -289,7 +289,9 @@ So instead of following the original instruction here, I put two Velcros for eac
 </figure>
 Unfortunately, this meant that I needed to glue in:
 $$
-2 \text{ (sides of each Velcro)} \times 9 \text{ (#panels)} \times 4 \text{ (#corners)} \times
+2 \text{ (sides of each Velcro)} \times 9 \text{ (#panels)} $$
+$$
+\times 4 \text{ (#corners)} \times
 2 \text{ (#Velcros per corner)} = 
 $$
 
