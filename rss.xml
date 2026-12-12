@@ -7,8 +7,16 @@
         <description><![CDATA[Posts on games, programming, and art.]]></description>
         <atom:link href="https://sygi.xyz/rss.xml" rel="self"
                    type="application/rss+xml" />
-        <lastBuildDate>Sat, 15 Aug 2026 00:00:00 UT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 00:00:00 UT</lastBuildDate>
         <item>
+    <title>Diving observations</title>
+    <link>https://sygi.xyz/posts/2026-12-12-diving-observations.html</link>
+    <description><![CDATA[<p>After doing my first scuba diving course, I had an opportunity to do some real diving and, since I liked it, I signed up for the second course (Sports Diver). Even though the curriculum covers the basics well, I decided to write down a few observations: the order of buying equipment, air usage during a dive, and responsibility for one’s own safety.</p>]]></description>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 UT</pubDate>
+    <guid>https://sygi.xyz/posts/2026-12-12-diving-observations.html</guid>
+    <dc:creator>Jakub Sygnowski</dc:creator>
+</item>
+<item>
     <title>Rhythm games</title>
     <link>https://sygi.xyz/posts/2026-08-15-ddr.html</link>
     <description><![CDATA[<p>Staying fit is important for health reasons, but I don’t particularly enjoy exercising for its own sake. To encourage myself to move more, I gamified the experience and looked into rhythm games.</p>]]></description>
